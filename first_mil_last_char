@@ -1,0 +1,8 @@
+def first_mid_last_char(string):
+    '''This function will get and display the first letter, middle letter and last leter of a string.'''
+    first_char = string[0]
+    end_char = string[-1]
+    print((f'{first_char}{mid_char}{end_char}'))
+
+text = 'Worksheet Last Checkpoint. Github'
+first_mid_last_char(text) #invoking function first_mid_last_char
